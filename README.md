@@ -1,10 +1,10 @@
-# Miroir RX : prototype privé « personnes »
+# Miroir RX : prototype « personnes »
 
 Ce candidat superpose des modèles anatomiques à la vidéo d'une personne. Il ne rend pas les objets transparents, n'applique aucun filtre vidéo global et ne sert pas de radiographie. Le mode par défaut calque le crâne et une main. Après démarrage, « Corps (essai) » ajoute une approximation de la cage thoracique, de la colonne, du bassin et des os principaux des bras et des jambes. Le casque visuel peut disparaître lorsque le visage est de profil ou trop petit. Les pieds et le suivi de plusieurs personnes ne sont pas couverts.
 
 ## Essai local
 
-Lancer `python -m http.server 8000 --bind 127.0.0.1` dans ce dossier, puis ouvrir `http://127.0.0.1:8000/` sur ce même appareil en navigateur. Une page ouverte sur un autre appareil doit être servie en HTTPS et ouverte directement dans le navigateur, qui peut alors demander l'accès à la caméra. WebGL et Internet requis pour charger les modèles MediaPipe. Le premier chargement peut prendre plusieurs secondes. L'application ne demande pas de micro et ne stocke ni n’envoie les images. L'archive n'inclut aucun média de test. Rien n'a été publié.
+Lancer `python -m http.server 8000 --bind 127.0.0.1` dans ce dossier, puis ouvrir `http://127.0.0.1:8000/` sur ce même appareil en navigateur. Une page ouverte sur un autre appareil doit être servie en HTTPS et ouverte directement dans le navigateur, qui peut alors demander l'accès à la caméra. WebGL et Internet requis pour charger les modèles MediaPipe. Le premier chargement peut prendre plusieurs secondes. L'application ne demande pas de micro et ne stocke ni n’envoie les images. L'archive n'inclut aucun média de test. La version en ligne est un prototype d’essai.
 
 ## Vérifié et à vérifier
 
